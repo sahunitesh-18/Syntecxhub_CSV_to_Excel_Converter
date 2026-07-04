@@ -1,0 +1,9 @@
+name,email,signup_date,amount,notes
+Alice Johnson,alice.j@example.com,2024-01-15,150.50,First purchase
+Bob Smith,bob.smith@example.com,2024-02-20,,Follow up needed
+Charlie Lee,charlie.lee@example.com,,89.99,
+Diana Prince,diana.p@example.com,2024-03-05,220.00,VIP customer
+Ethan Wright,,2024-03-18,45.25,
+Fiona Grant,fiona.g@example.com,2024-04-01,,Referred by Alice
+George Kim,george.kim@example.com,2024-04-22,310.75,Bulk order
+Hannah Ray,hannah.ray@example.com,2024-05-10,,
